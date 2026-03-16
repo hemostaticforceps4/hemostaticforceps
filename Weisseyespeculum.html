@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weiss Eye Speculum | Ophthalmic Surgical Instruments</title>
+<meta name="description" content="High quality Weiss Eye Speculum designed for ophthalmic procedures. Precision-crafted stainless steel surgical instrument.">
+
+<style>
+:root{
+  --primary:#0b3c5d;
+  --secondary:#2ca6a4;
+  --light:#f4f8fb;
+  --dark:#1b262c;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,Arial,sans-serif;}
+
+body{background:#fff;color:#333;line-height:1.6}
+
+/* HEADER */
+header{
+  background:#ffffff;
+  box-shadow:0 6px 25px rgba(0,0,0,.08);
+}
+.nav{
+  max-width:1300px;
+  margin:auto;
+  padding:20px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-size:30px;
+  font-weight:800;
+  color:var(--primary);
+}
+.logo span{color:var(--accent);}
+.nav ul{
+  list-style:none;
+  display:flex;
+  gap:30px;
+  margin:0;
+}
+.nav a{
+  text-decoration:none;
+  font-weight:600;
+  color:#374151;
+}
+.nav a:hover{color:var(--accent);}
+
+/* SECTION */
+.section{padding:70px 8%}
+.section.alt{background:var(--light)}
+
+/* PRODUCT LAYOUT */
+.product-wrap{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:50px;
+  align-items:flex-start;
+}
+
+/* IMAGE GALLERY */
+.main-img{
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+.main-img img{width:100%;display:block}
+
+.thumb-row{
+  display:flex;
+  gap:15px;
+  margin-top:18px;
+}
+.thumb-row img{
+  width:90px;
+  height:90px;
+  object-fit:cover;
+  border-radius:10px;
+  cursor:pointer;
+  border:2px solid transparent;
+  transition:.3s;
+}
+.thumb-row img:hover{border-color:var(--secondary)}
+
+/* PRODUCT CONTENT */
+.product-content h2{
+  font-size:32px;
+  color:var(--primary);
+  margin-bottom:15px;
+}
+.product-content p{
+  margin-bottom:18px;
+  color:#555;
+}
+.features{
+  margin-top:25px;
+}
+.features h4{
+  color:var(--primary);
+  margin-bottom:10px;
+}
+.features ul{
+  padding-left:20px;
+}
+.features li{
+  margin-bottom:8px;
+}
+
+/* INFO STRIP */
+.info-strip{
+  background:linear-gradient(135deg,var(--secondary),#58c9c6);
+  color:#fff;
+  padding:45px 8%;
+  text-align:center;
+}
+.info-strip h3{font-size:26px;margin-bottom:10px}
+
+/* FOOTER */
+footer{
+  background:var(--dark);
+  color:#cbd5f5;
+  padding:80px 24px;
+}
+.footer-inner{
+  max-width:1300px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:40px;
+}
+footer h4{color:#ffffff;}
+footer a{
+  display:block;
+  color:#cbd5f5;
+  text-decoration:none;
+  margin:6px 0;
+}
+footer a:hover{color:var(--accent);}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav">
+    <div class="logo">Surgi<span>Pro</span></div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- PRODUCT SECTION -->
+<section class="section">
+  <div class="product-wrap">
+
+    <!-- LEFT: IMAGES -->
+    <div>
+      <div class="main-img">
+        <img id="mainImage" src="images/weiss1.webp" alt="Weiss Eye Speculum">
+      </div>
+
+      <div class="thumb-row">
+        <img src="images/weiss1.webp" onclick="changeImg(this)">
+        <img src="images/weiss2.webp" onclick="changeImg(this)">
+        <img src="images/weiss3.jpg" onclick="changeImg(this)">
+      </div>
+    </div>
+
+    <!-- RIGHT: CONTENT -->
+    <div class="product-content">
+      <h2>Weiss Eye Speculum</h2>
+
+      <p>
+        The Weiss Eye Speculum is a high-precision ophthalmic surgical instrument
+        specifically designed to gently retract the eyelids during eye examinations
+        and surgical procedures. Manufactured using premium-grade stainless steel,
+        this instrument offers exceptional durability, corrosion resistance, and
+        long-term performance in clinical environments.
+      </p>
+
+      <p>
+        Its ergonomic spring mechanism ensures smooth and controlled eyelid
+        retraction while minimizing patient discomfort. The polished surface
+        and finely finished edges allow safe handling and easy sterilization,
+        making it suitable for repeated use in operating rooms and eye clinics.
+      </p>
+
+      <p>
+        The Weiss Eye Speculum is widely used in procedures such as cataract surgery,
+        glaucoma treatment, retinal examinations, and general ophthalmic interventions.
+        Its balanced design provides surgeons with optimal visibility and access
+        to the surgical field, enhancing procedural efficiency and accuracy.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Premium quality medical-grade stainless steel</li>
+          <li>Spring-loaded design for controlled eyelid retraction</li>
+          <li>Smooth polished finish for patient safety</li>
+          <li>Autoclavable and corrosion resistant</li>
+          <li>Reusable and easy to sterilize</li>
+          <li>Ideal for cataract and ophthalmic surgeries</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<section class="info-strip">
+  <h3>Precision Instruments for Modern Ophthalmic Surgery</h3>
+  <p>Trusted by eye surgeons and healthcare professionals worldwide</p>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>SurgiPro</h4>
+      <p>Manufacturer & exporter of professional medical instruments.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <a href="GuytonParkeyespeculum.html">Guyton-Park Eye Speculum</a>
+      <a href="VirtusSplinterForceps.html">Virtus Splinter Forceps</a>
+      <a href="Weisseyespeculum.html">Weiss Eye Speculum</a>
+      <a href="automatictweezer.html">Automatic Tweezer</a>
+      <a href="Collintongueholdingforceps.html">Collin Tongue Holding Forceps</a>
+      <a href="parkeyespeculum.html">Park Eye Speculum</a>
+      <a href="Youngtongueholdingforceps.html">Young Tongue Holding Forceps</a>
+      <a href="Stieglitzsplinterforceps.html">Stieglitz Splinter Forceps</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function changeImg(img){
+  document.getElementById("mainImage").src = img.src;
+}
+</script>
+
+</body>
+</html>
